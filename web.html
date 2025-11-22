@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduManage – School Management System</title>
+    <link rel="stylesheet" href="web.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="title">EduManage</div>
+        <nav>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#students">Students</a>
+            <a href="#teachers">Teachers</a>
+            <a href="#attendance">Attendance</a>
+            <a href="#notice">Notice</a>
+        </nav>
+    </header>
+
+    <!-- HERO / TOP SECTION -->
+    <section class="hero">
+        <h1>Welcome to EduManage</h1>
+        <p>A Smart Web Application to Manage School Easily.</p>
+        <button class="btn">Get Started</button>
+    </section>
+
+    <!-- DASHBOARD -->
+    <section id="dashboard" class="section">
+        <h2>Dashboard Overview</h2>
+
+        <div class="dashboard-boxes">
+
+            <div class="card">
+                <h3>52</h3>
+                <p>Total Students</p>
+            </div>
+
+            <div class="card">
+                <h3>20</h3>
+                <p>Total Teachers</p>
+            </div>
+
+            <div class="card">
+                <h3>96%</h3>
+                <p>Attendance Rate</p>
+            </div>
+
+            <div class="card">
+                <h3>5</h3>
+                <p>New Notices</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- STUDENT SECTION -->
+    <section id="students" class="section">
+        <h2>Students List</h2>
+
+        <table>
+            <tr>
+                <th>Name</th>
+                <th>Class</th>
+                <th>Roll No</th>
+                <th>Status</th>
+            </tr>
+
+            <tr>
+                <td>Aman Sharma</td>
+                <td>10th</td>
+                <td>12</td>
+                <td>Present</td>
+            </tr>
+
+            <tr>
+                <td>Priya Gupta</td>
+                <td>9th</td>
+                <td>23</td>
+                <td>Absent</td>
+            </tr>
+
+            <tr>
+                <td>Vikas Singh</td>
+                <td>12th</td>
+                <td>04</td>
+                <td>Present</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- TEACHER SECTION -->
+    <section id="teachers" class="section">
+        <h2>Teachers</h2>
+
+        <div class="teacher-grid">
+            <div class="teacher-card">
+                <h3>Ms. Anjali</h3>
+                <p>Maths Teacher</p>
+            </div>
+
+            <div class="teacher-card">
+                <h3>Mr. Raj</h3>
+                <p>Science Teacher</p>
+            </div>
+
+            <div class="teacher-card">
+                <h3>Mrs. Kavita</h3>
+                <p>English Teacher</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ATTENDANCE -->
+    <section id="attendance" class="section">
+        <h2>Attendance System</h2>
+
+        <form id="attendanceForm">
+            <input type="text" id="studentName" placeholder="Enter Student Name" required>
+            <button class="btn" type="submit">Mark Present</button>
+        </form>
+
+        <p id="attendanceMsg"></p>
+    </section>
+
+    <!-- NOTICE -->
+    <section id="notice" class="section">
+        <h2>School Notice Board</h2>
+
+        <ul class="notice-list">
+            <li>📢 School will remain closed on Saturday.</li>
+            <li>📢 Annual function practice from next week.</li>
+            <li>📢 Fee submission last date: 30th July.</li>
+        </ul>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 EduManage – School Management Web App</p>
+         <p>Created by Anil kumar</p>
+    </footer>
+
+<script src="web.js"></script>
+</body>
+</html>
